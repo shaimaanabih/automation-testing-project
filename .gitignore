@@ -1,0 +1,12 @@
+# Build output
+target/
+logs/
+
+# Allure: results are NOT committed, the generated allure-report folder IS committed
+allure-results/
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store

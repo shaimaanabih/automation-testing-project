@@ -1,0 +1,27 @@
+{
+  "validLogin": {
+    "description": "valid admin user",
+    "username": "Admin",
+    "password": "admin123"
+  },
+  "invalidLogins": [
+    {
+      "description": "wrong username and wrong password",
+      "username": "WrongUser",
+      "password": "WrongPass123"
+    }
+  ],
+  "existingEmployee": {
+    "fullName": "Joseph  Evans"
+  },
+  "nonExistingEmployee": {
+    "fullName": "XYZNonExisting123"
+  },
+  "lastNameOnlyEmployee": {
+    "lastName": "Tester"
+  },
+  "newEmployee": {
+    "firstName": "Shaimaa",
+    "lastName": "Tester"
+  }
+}
